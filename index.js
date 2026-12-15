@@ -1,1 +1,2 @@
-echo "console.log('Halo Nur Hidayatul Fitriyah');" > index.js
+console.log("Halo Nur Hidayatul Fitriyah!");
+console.log("Praktikum Standarisasi Coding - Pertemuan 9");
